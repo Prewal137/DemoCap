@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Udaan – Transform Learning</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <section class="glass-panel fade-in">
+    <h1>Transform Learning with AI-Powered Education</h1>
+    <p>Udaan makes education accessible for students with learning disabilities through innovative technology, personalized learning paths, and comprehensive support tools.</p>
+    <h2>Powerful Features for Every Learning Style</h2>
+    <div class="feature-card">
+      <span class="module-icon" data-tooltip="Smart PDF Processing">📚</span>
+      <span>AI summaries, translations & audio narration</span>
+    </div>
+    <div class="feature-card">
+      <span class="module-icon" data-tooltip="Audio Narration">🎧</span>
+      <span>High-quality text-to-speech for textbooks</span>
+    </div>
+    <div class="feature-card">
+      <span class="module-icon" data-tooltip="Multi-language Support">🌏</span>
+      <span>Content translation, Hindi font support</span>
+    </div>
+    <div class="feature-card">
+      <span class="module-icon" data-tooltip="AI-Powered Learning">🤖</span>
+      <span>Flashcards and quizzes generated automatically</span>
+    </div>
+    <div class="feature-card">
+      <span class="module-icon" data-tooltip="Dyslexic-Friendly">💙</span>
+      <span>Special reading modes for accessibility</span>
+    </div>
+    <div class="feature-card">
+      <span class="module-icon" data-tooltip="Progress Tracking">📊</span>
+      <span>Monitor learning progress with analytics</span>
+    </div>
+    <div style="display:flex; gap:12px; margin-top:20px; flex-wrap:wrap;">
+      <a class="cta" href="{{ url_for('role_page', role='student') }}">I'm a Student</a>
+      <a class="cta" href="{{ url_for('role_page', role='teacher') }}">I'm a Teacher/Parent</a>
+    </div>
+  </section>
+</body>
+</html>
